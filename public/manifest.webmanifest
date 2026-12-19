@@ -1,0 +1,25 @@
+{
+    "id": "./",
+    "name": "Kurikulum App - SMK Negeri 4 Kendal",
+    "short_name": "Kurikulum App",
+    "description": "Agenda dan informasi kurikulum SMK Negeri 4 Kendal.",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#f6f8fc",
+    "theme_color": "#1a237e",
+    "icons": [
+        {
+            "src": "pwa-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "pwa-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        }
+    ]
+}

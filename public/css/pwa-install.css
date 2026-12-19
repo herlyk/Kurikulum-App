@@ -1,0 +1,92 @@
+.pwa-install[hidden],
+.pwa-install-help[hidden] {
+    display: none !important;
+}
+
+.pwa-install {
+    position: fixed;
+    right: 20px;
+    bottom: 104px;
+    z-index: 2050;
+    width: min(360px, calc(100vw - 32px));
+    padding: 20px;
+    border: 1px solid #e8ebf3;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 12px 36px #1725542e;
+    color: #172554;
+}
+
+.pwa-install-dismiss {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #64748b;
+    font-size: 24px;
+    line-height: 1;
+}
+
+.pwa-install-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-right: 14px;
+}
+
+.pwa-install-icon {
+    display: grid;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+    border-radius: 12px;
+    background: #eef0ff;
+    color: #1a237e;
+}
+
+.pwa-install-heading h2 {
+    margin: 0 0 4px;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.pwa-install-heading p,
+.pwa-install-help {
+    margin: 0;
+    color: #64748b;
+    font-size: .85rem;
+    line-height: 1.5;
+}
+
+.pwa-install-help {
+    margin-top: 12px;
+}
+
+.pwa-install-action {
+    width: 100%;
+    margin-top: 16px;
+    padding: 10px 14px;
+    border: 0;
+    border-radius: 8px;
+    background: #1a237e;
+    color: #fff;
+    font: inherit;
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.pwa-install-action:hover {
+    background: #283593;
+}
+
+@media (max-width: 575.98px) {
+    .pwa-install {
+        right: 16px;
+        bottom: 100px;
+        left: 16px;
+        width: auto;
+    }
+}
